@@ -1,0 +1,136 @@
+.page-sources {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.8rem 1.25rem 3.5rem;
+}
+
+.sources-entete {
+  margin-bottom: 1.35rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--papier-bord);
+}
+
+.sources-titre {
+  margin: 0;
+  font-family: var(--police-titre);
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.sources-intro {
+  margin: 0.35rem 0 0;
+  color: var(--encre-douce);
+  font-size: 0.95rem;
+}
+
+.sources-bilan-grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.4rem;
+}
+
+.sources-carte-bilan {
+  padding: 0.85rem 1rem;
+  background: var(--papier-clair);
+  border: 1px solid var(--papier-bord);
+  border-radius: 4px;
+}
+
+.sources-bilan-nombre {
+  display: block;
+  font-family: var(--police-titre);
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--accent);
+  line-height: 1.1;
+}
+
+.sources-bilan-texte {
+  display: block;
+  margin-top: 0.22rem;
+  font-size: 0.84rem;
+  color: var(--encre-douce);
+}
+
+.sources-deux-colonnes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.sources-encadre {
+  padding: 1rem 1.1rem;
+  background: var(--papier-clair);
+  border: 1px solid var(--papier-bord);
+  border-radius: 4px;
+}
+
+.sources-encadre h2 {
+  margin: 0 0 0.7rem;
+  font-family: var(--police-titre);
+  font-size: 1.2rem;
+}
+
+.couverture-ligne {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.3rem 0;
+  border-bottom: 1px solid var(--papier-ombre);
+  font-size: 0.86rem;
+}
+
+.sources-filtres {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 0.9rem;
+  margin-bottom: 1.1rem;
+  background: var(--papier-clair);
+  border: 1px solid var(--papier-bord);
+  border-radius: 4px;
+}
+
+.sources-filtres input[type="search"],
+.sources-filtres select {
+  padding: 0.35rem 0.6rem;
+  border: 1px solid var(--papier-bord);
+  border-radius: 3px;
+  background: var(--papier);
+  font-size: 0.86rem;
+}
+
+.sources-filtres input[type="search"] {
+  flex: 1;
+  min-width: 200px;
+}
+
+.sources-registre-liste {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sources-citation {
+  padding: 0.85rem 1rem;
+  background: var(--papier-clair);
+  border: 1px solid var(--papier-bord);
+  border-radius: 4px;
+}
+
+.sources-citation-personnes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.5rem;
+  padding-top: 0.45rem;
+  border-top: 1px solid var(--papier-ombre);
+  font-size: 0.83rem;
+}

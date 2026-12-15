@@ -1,0 +1,44 @@
+{
+  "name": "genealogy-research-team",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "db:schema": "tsx scripts/appliquer-schema.ts",
+    "arbre:migrer": "tsx scripts/migrer-fichier.ts",
+    "arbre:ecrire": "tsx scripts/ecrire-arbre.ts",
+    "arbre:verifier": "tsx scripts/verifier-arbre.ts",
+    "professions:verifier": "tsx scripts/verifier-professions.ts",
+    "disposition:mesurer": "tsx scripts/mesurer-disposition.ts",
+    "actes:envoyer": "tsx scripts/envoyer-actes.ts",
+    "envoyer-actes": "tsx scripts/envoyer-actes.ts"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.2.8",
+    "@fontsource/eb-garamond": "^5.2.9",
+    "@fontsource/ibm-plex-sans": "^5.2.8",
+    "@fontsource/im-fell-english": "^5.2.7",
+    "@fontsource/instrument-sans": "^5.2.8",
+    "@neondatabase/serverless": "^1.2.2",
+    "@vercel/blob": "^2.9.0",
+    "d3-selection": "^3.0.0",
+    "d3-zoom": "^3.0.0",
+    "next": "15.5.4",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@types/d3-selection": "^3.0.11",
+    "@types/d3-zoom": "^3.0.8",
+    "@types/node": "^22.18.6",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
