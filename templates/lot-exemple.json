@@ -1,0 +1,33 @@
+{
+  "par_qui": "agent-coordinateur",
+  "quoi": "exemple fictif : ajout de l'acte de mariage Perrin-Faure après accord",
+  "arbre": {
+    "titre": "Arbre fictif d'exemple",
+    "personnes": [
+      {
+        "id": "camille-moreau",
+        "prenoms": "Camille",
+        "nom": "MOREAU",
+        "sexe": "femme",
+        "generation": 1,
+        "ordre": 1,
+        "role": "personne racine",
+        "roleCourt": "racine",
+        "statut": "prouve",
+        "statutDetail": "acte d'état civil",
+        "naissance": {
+          "date": "14/03/1996",
+          "lieu": "Rennes (35)",
+          "statut": "prouve"
+        },
+        "notes": [],
+        "sources": [
+          "Extrait d'acte de naissance n° 412, Rennes (Ille-et-Vilaine), 1996"
+        ],
+        "texte": "Camille MOREAU, née à Rennes en 1996."
+      }
+    ],
+    "unions": [],
+    "fratries": []
+  }
+}

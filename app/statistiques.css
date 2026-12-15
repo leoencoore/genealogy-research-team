@@ -1,0 +1,178 @@
+.page-statistiques {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.8rem 1.25rem 3.5rem;
+}
+
+.stats-entete {
+  margin-bottom: 1.4rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--papier-bord);
+}
+
+.stats-titre {
+  margin: 0;
+  font-family: var(--police-titre);
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.stats-intro {
+  margin: 0.35rem 0 0;
+  color: var(--encre-douce);
+  font-size: 0.96rem;
+}
+
+.stats-filtres {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 0.9rem;
+  margin-bottom: 1.4rem;
+  background: var(--papier-clair);
+  border: 1px solid var(--papier-bord);
+  border-radius: 4px;
+}
+
+.stats-filtres select,
+.stats-filtres button {
+  padding: 0.32rem 0.62rem;
+  border: 1px solid var(--papier-bord);
+  border-radius: 3px;
+  background: var(--papier);
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.stats-filtres button[data-actif="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--papier-clair);
+}
+
+.stats-compteurs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.6rem;
+}
+
+.stats-carte-chiffre {
+  padding: 0.9rem 1rem;
+  background: var(--papier-clair);
+  border: 1px solid var(--papier-bord);
+  border-radius: 4px;
+}
+
+.stats-chiffre-valeur {
+  display: block;
+  font-family: var(--police-titre);
+  font-size: 1.85rem;
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--accent);
+}
+
+.stats-chiffre-libelle {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.84rem;
+  color: var(--encre-douce);
+}
+
+.stats-grille-blocs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.1rem;
+  margin-bottom: 1.4rem;
+}
+
+.stats-bloc {
+  padding: 1.05rem 1.15rem;
+  background: var(--papier-clair);
+  border: 1px solid var(--papier-bord);
+  border-radius: 4px;
+}
+
+.stats-bloc-titre {
+  margin: 0 0 0.8rem;
+  font-family: var(--police-titre);
+  font-size: 1.22rem;
+  font-weight: 600;
+}
+
+.barre-famille-ligne {
+  margin-bottom: 0.58rem;
+}
+
+.barre-famille-entete {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.86rem;
+  margin-bottom: 0.18rem;
+}
+
+.barre-famille-fond {
+  height: 8px;
+  background: var(--papier-ombre);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.barre-famille-rempli {
+  height: 100%;
+  border-radius: 2px;
+}
+
+.colonnes-generations {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.65rem;
+  min-height: 160px;
+  padding-top: 0.5rem;
+}
+
+.colonne-gen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.colonne-gen-pile {
+  width: 100%;
+  max-width: 42px;
+  display: flex;
+  flex-direction: column-reverse;
+  border-radius: 2px;
+  overflow: hidden;
+  background: var(--papier-ombre);
+}
+
+.colonne-gen-label {
+  font-size: 0.78rem;
+  color: var(--encre-douce);
+}
+
+.stats-table-personnes {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.stats-table-personnes th,
+.stats-table-personnes td {
+  padding: 0.48rem 0.6rem;
+  text-align: left;
+  border-bottom: 1px solid var(--papier-bord);
+}
+
+.stats-table-personnes th {
+  font-family: var(--police-titre);
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--encre-douce);
+}
